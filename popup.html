@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+    <head>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                width: 300px;
+                padding: 15px;
+                background: #2b2b2b;
+                color: #fff;
+            }
+            h3 {
+                margin-top: 0;
+                color: #00ffcc;
+            }
+            label {
+                font-size: 12px;
+                display: block;
+                margin-top: 10px;
+            }
+            input {
+                width: 100%;
+                padding: 5px;
+                margin-top: 5px;
+                box-sizing: border-box;
+                background: #444;
+                border: 1px solid #666;
+                color: white;
+            }
+            button {
+                width: 100%;
+                padding: 8px;
+                margin-top: 15px;
+                background: #00ffcc;
+                color: #000;
+                border: none;
+                font-weight: bold;
+                cursor: pointer;
+            }
+            button:hover {
+                background: #00ccaa;
+            }
+            #status {
+                margin-top: 10px;
+                font-size: 12px;
+                text-align: center;
+                color: #aaa;
+            }
+        </style>
+    </head>
+    <body>
+        <h3>OBS Protector Setup</h3>
+        <label>OBS WebSocket Port</label>
+        <input type="text" id="port" placeholder="4455" />
+
+        <label>OBS WebSocket Password</label>
+        <input
+            type="password"
+            id="password"
+            placeholder="Leave blank if none"
+        />
+
+        <label>OBS Scene Name</label>
+        <input type="text" id="scene" placeholder="e.g. Omegle Scene" />
+
+        <label>Poster Source Name</label>
+        <input type="text" id="source" placeholder="e.g. Safe Poster" />
+
+        <button id="saveBtn">Save & Connect</button>
+        <div id="status">Waiting for connection...</div>
+
+        <script src="popup.js"></script>
+    </body>
+</html>
